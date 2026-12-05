@@ -27,13 +27,13 @@ I use this GitHub profile to document personal learning projects and demonstrate
 
 | Project | Focus | Availability |
 | --- | --- | --- |
-| Finance Process Control | Invoice verification and Excel reporting | Personal demonstration project |
+| [Finance Process Control](https://github.com/vladimirgaus/finance-process-control) | Invoice verification and Excel reporting | Documentation available; workbook pending review |
 | [Personal portfolio website](https://vladimirgaus.de/) | Angular, SEO and web security | Live website |
 | DATEV financial accounting practice | Accounting workflows and reporting | Personal learning project |
 
-Separate public project repositories are planned. Source files are not yet published here.
+The Finance Process Control documentation repository is available. Additional project repositories are planned; original project files have not yet been published here.
 
-### Finance Process Control
+### [Finance Process Control](https://github.com/vladimirgaus/finance-process-control)
 
 An Excel-based demonstration project for accounts payable and invoice verification, using fictional business data.
 
