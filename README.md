@@ -1,3 +1,5 @@
+![Vladimir Gaus — Professional portfolio: finance, data, automation and software](assets/banner.svg)
+
 # Vladimir Gaus
 
 **Business Administration Trainee | Finance & Accounting | Data Analytics | Business Process Automation**
@@ -23,7 +25,13 @@ I use this GitHub profile to document personal learning projects and demonstrate
 
 ## Selected projects
 
-The following projects are part of my personal portfolio. Separate public repositories are planned; this overview does not imply that their source files are already available on GitHub.
+| Project | Focus | Availability |
+| --- | --- | --- |
+| Finance Process Control | Invoice verification and Excel reporting | Personal demonstration project |
+| [Personal portfolio website](https://vladimirgaus.de/) | Angular, SEO and web security | Live website |
+| DATEV financial accounting practice | Accounting workflows and reporting | Personal learning project |
+
+Separate public project repositories are planned. Source files are not yet published here.
 
 ### Finance Process Control
 
@@ -46,10 +54,13 @@ A personal accounting learning project focused on financial accounting workflows
 
 ## Tools and technologies
 
-**Business applications:** Microsoft Excel, Word, Outlook, Access, DATEV  
-**Programming and web:** Python, TypeScript, Angular, HTML, CSS  
-**Development and analysis:** Git, GitHub, Visual Studio Code, data preparation and reporting  
-**Enterprise systems:** SAP business process fundamentals
+| Area | Tools and technologies |
+| --- | --- |
+| Business applications | `Excel` `Word` `Outlook` `Access` `DATEV` |
+| Programming and web | `Python` `TypeScript` `Angular` `HTML` `CSS` |
+| Development | `Git` `GitHub` `VS Code` |
+| Data and reporting | Data preparation, analysis and reporting |
+| Enterprise systems | SAP business process fundamentals |
 
 ## Selected professional development
 
