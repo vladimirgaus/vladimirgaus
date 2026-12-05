@@ -1,16 +1,74 @@
-## Hi there 👋
+# Vladimir Gaus
 
-<!--
-**vladimirgaus/vladimirgaus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Administration Trainee | Finance & Accounting | Data Analytics | Business Process Automation**
 
-Here are some ideas to get you started:
+[Personal website](https://vladimirgaus.de/) · [LinkedIn](https://www.linkedin.com/in/vladimir-gaus-7408a6177/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in the Kassel region, Germany.
+
+## Professional profile
+
+I am a trainee in office management (Kaufmann für Büromanagement) at BTZ Kassel gGmbH, with an expected IHK qualification in 2028. My focus is on connecting business administration with digital technologies, structured data and practical process improvements.
+
+I use this GitHub profile to document personal learning projects and demonstrate how software, data analysis and automation can support administrative and financial workflows.
+
+## Areas of focus
+
+| Business & finance | Digital technologies |
+| --- | --- |
+| Financial accounting and invoice verification | Microsoft Excel and data analysis |
+| Human resources administration | Python and process automation |
+| Office management and procurement | Angular, TypeScript, HTML and CSS |
+| Business process documentation | Data quality and application security |
+
+## Selected projects
+
+The following projects are part of my personal portfolio. Separate public repositories are planned; this overview does not imply that their source files are already available on GitHub.
+
+### Finance Process Control
+
+An Excel-based demonstration project for accounts payable and invoice verification, using fictional business data.
+
+- Cross-checking invoices against purchase orders
+- Duplicate invoice detection
+- Invoice amount and VAT discrepancy checks
+- Payment deadline monitoring and management reporting
+
+### Personal portfolio website
+
+[**vladimirgaus.de**](https://vladimirgaus.de/) — an Angular-based personal website presenting my professional background, competencies and projects.
+
+Areas of work include static prerendering, structured data (JSON-LD), search engine optimization, web performance and content security policies.
+
+### DATEV financial accounting practice
+
+A personal accounting learning project focused on financial accounting workflows, postings, supplier accounts, open items and accounting reports in DATEV.
+
+## Tools and technologies
+
+**Business applications:** Microsoft Excel, Word, Outlook, Access, DATEV  
+**Programming and web:** Python, TypeScript, Angular, HTML, CSS  
+**Development and analysis:** Git, GitHub, Visual Studio Code, data preparation and reporting  
+**Enterprise systems:** SAP business process fundamentals
+
+## Selected professional development
+
+- Microsoft Excel Professional Certificate
+- Financial Accounting Fundamentals — University of Virginia
+- SAP Professional Fundamentals
+- Foundations of Project Management — Google
+- DsiN-Digitalführerschein — Level 3 (professional)
+- Further learning in data science and cybersecurity
+
+These are selected course and professional-development credentials; my ongoing vocational training is separate.
+
+## Documentation principles
+
+My public projects aim to provide clear objectives, reproducible examples, documented assumptions and practical test cases. Demonstration data should be fictional or appropriately anonymized. Confidential business data, credentials and personal information belonging to third parties are not intended for publication.
+
+## Connect
+
+- Website: [vladimirgaus.de](https://vladimirgaus.de/)
+- LinkedIn: [Professional profile](https://www.linkedin.com/in/vladimir-gaus-7408a6177/)
+
+I am interested in practical applications of business administration, data analysis and digital process improvement.
